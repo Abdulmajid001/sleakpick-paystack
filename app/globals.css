@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-brand-light: #F7F8FA;       
+  --color-brand-orange: #FFF0DB;     
+  --color-brand-dark: #0a0a0a;    
+  --color-brand-green: #0D2227;
+  
+
+  /* On-dark screen */
+  --color-brand-dark-2: #0b0b0d;       
+  --color-brand-light-2: #F6F7FF;      
+  --color-brand-gray: #45454D;       
+  --color-brand-grey-2: #111116;     
+
+}
+
+html{
+  font-size: 70%;
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: var(--color-brand-orange);
+  color: var(--color-brand-dark);
+  line-height: 1; 
+}
+
+
+
+/* Minimal horizontal scrollbar (thumb only) */
+.scrollbar-thin::-webkit-scrollbar {
+  /* a WebKit/Blink vendor pseudo-element that targets the whole scrollbar box for the element. */
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  /* ::-webkit-scrollbar-thumb styles the draggable thumb (the movable knob you drag to scroll). */
+  background-color: #b0b0b0;
+  border-radius: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  /* This changes the thumb color when the user hovers over it (darker gray #888) */
+  background-color: #888;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  /* Hide scrollbar track completely */
+  background: transparent;
+}
+
+
